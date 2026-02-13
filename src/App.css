@@ -1,0 +1,8 @@
+.App {
+  min-height: 100vh;
+}
+
+/* Smooth scroll padding */
+section {
+  scroll-margin-top: 80px;
+}

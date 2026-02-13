@@ -1,0 +1,167 @@
+.experience {
+  padding: 6rem 0;
+  background-color: var(--bg-primary);
+  transition: background-color 0.3s ease;
+}
+
+.experience-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  position: relative;
+  padding-left: 2rem;
+}
+
+.experience-timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--accent-color) 0%, var(--accent-hover) 100%);
+  border-radius: 2px;
+}
+
+.experience-item {
+  position: relative;
+  padding-left: 3rem;
+}
+
+.experience-item::before {
+  content: '';
+  position: absolute;
+  left: -1.5rem;
+  top: 0.5rem;
+  width: 15px;
+  height: 15px;
+  background-color: var(--accent-color);
+  border-radius: 50%;
+  border: 3px solid var(--bg-primary);
+  box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.3);
+}
+
+.experience-item.highlighted::before {
+  background-color: #00ff88;
+  box-shadow: 0 0 0 3px rgba(0, 255, 136, 0.3);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 3px rgba(0, 255, 136, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(0, 255, 136, 0.1);
+  }
+}
+
+.experience-content {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.05) 0%, rgba(0, 153, 204, 0.02) 100%);
+  padding: 2rem;
+  border-radius: 15px;
+  border: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.experience-item.highlighted .experience-content {
+  background: linear-gradient(135deg, rgba(0, 255, 136, 0.1) 0%, rgba(0, 212, 255, 0.05) 100%);
+  border-color: rgba(0, 255, 136, 0.3);
+}
+
+.experience-content:hover {
+  transform: translateX(10px);
+  border-color: var(--accent-color);
+  box-shadow: 0 10px 30px rgba(0, 212, 255, 0.2);
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.experience-position {
+  color: var(--accent-color);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.experience-item.highlighted .experience-position {
+  color: #00ff88;
+}
+
+.experience-period {
+  color: var(--text-tertiary);
+  font-size: 0.9rem;
+  background: rgba(0, 212, 255, 0.1);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.experience-company {
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+  font-weight: 500;
+}
+
+.experience-location {
+  color: var(--text-tertiary);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.experience-responsibilities {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.experience-responsibilities li {
+  color: var(--text-secondary);
+  padding: 0.5rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  line-height: 1.7;
+}
+
+.experience-responsibilities li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+.experience-item.highlighted .experience-responsibilities li::before {
+  color: #00ff88;
+}
+
+@media (max-width: 768px) {
+  .experience-timeline {
+    padding-left: 1.5rem;
+  }
+  
+  .experience-item {
+    padding-left: 2rem;
+  }
+  
+  .experience-item::before {
+    left: -1rem;
+  }
+  
+  .experience-header {
+    flex-direction: column;
+  }
+  
+  .experience-position {
+    font-size: 1.2rem;
+  }
+}

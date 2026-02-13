@@ -1,0 +1,100 @@
+.education {
+  padding: 6rem 0;
+  background-color: var(--bg-secondary);
+  transition: background-color 0.3s ease;
+}
+
+.education-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.education-card {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.05) 0%, rgba(0, 153, 204, 0.02) 100%);
+  padding: 3rem;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-color);
+  box-shadow: 0 20px 40px rgba(0, 212, 255, 0.3);
+}
+
+.education-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.education-degree {
+  color: var(--accent-color);
+  font-size: 1.8rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+.education-period {
+  color: var(--text-tertiary);
+  font-size: 1rem;
+  background: rgba(0, 212, 255, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.education-institution {
+  color: var(--text-primary);
+  font-size: 1.3rem;
+  margin: 0.5rem 0;
+  font-weight: 500;
+}
+
+.education-location {
+  color: var(--text-tertiary);
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  font-style: italic;
+}
+
+.education-achievements {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.achievement {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.achievement-label {
+  color: var(--text-tertiary);
+  font-size: 0.9rem;
+}
+
+.achievement-value {
+  color: var(--accent-color);
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .education-card {
+    padding: 2rem;
+  }
+  
+  .education-degree {
+    font-size: 1.4rem;
+  }
+  
+  .education-header {
+    flex-direction: column;
+  }
+}
